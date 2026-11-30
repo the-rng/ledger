@@ -1,0 +1,22 @@
+{
+    "round_id": "357f2bf9-6959-44de-8092-cb3648360def",
+    "draw_title": "FIREWOOD BUNDLE | SUPPLIED BY PEARSONS OF DUNS",
+    "competition_url": "https://borderscompetitions.co.uk/comp/firewood-bundle-supplied-by-pearsons-of-duns/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "5b12024da24e48bc56a93d85f708dd245088db08df5925881ffa461e44b82a64",
+    "drand_seed_hash": "8efa0947458296a226b55125b15cc18e95e5737d54db64cc56f905763c59aead27e959832f44ca3353b23430a18035fb",
+    "client_seed": "1796072428778",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 12864,
+    "max_tickets": 33520,
+    "combined_hash": "2271c6893e3eb353957a77bd0e6cbfd25daf44fe576b038c77737950bc528acc",
+    "result": "11523",
+    "external_round_id": "34423024",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:00:28.000000Z",
+    "revealed_at": "2026-11-30T21:00:38.000000Z"
+}
