@@ -1,0 +1,20 @@
+{
+    "record_id": "UK1qM9U66dL2Wx",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "HUGE CASH INSTANT WINS | £30,000 JACKPOT | £5,000 END PRIZE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/huge-cash-instant-wins-30000-jackpot-5000-end-prize/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3721327,
+    "text": "bc-audit-reveal 1\nseal 57342eafae9788be99fefffce047169e447850fdd5b5296b987514347bbb9cee\nkey 6392d9c02a12b2ae31aba10e02ba4c929c57d0509c5a0dff959ea923d34ab9e7\nissued 185959\nlines 3054 6f45c6a46faeb83f88997f3e825cbbdf486b812a4225ec047bbee46653f38d10\nwins 4 09c62d379849963cf75ac4451b170c5fb44a6197de36cc4bf588d7b5325eb081\nchain 893 4776d0bfc1138f1b6f94b6c8277c0d6ab29c52a9192ef671667b18b008e2d15d\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-11-30T20:45:02Z\n",
+    "text_sha256": "aeed787790c7fe45fb4dc9d77cd49855eadd6ed744632c4eea9df894ab4cf2ae",
+    "seal_record": "6YkRdbtKwHFPRq",
+    "key_matches_seal": true,
+    "received_at": "2026-11-30T20:45:04.000000Z",
+    "prev_hash": "86a81fb601b6a74a3a50f4e257ddf0e89a451f7ed7b60afcece4667c4ad03c22",
+    "record_hash": "a857fda796805722cb91bc4cbf5e19d53555981aedc0b4157d99ed2bed70fd8a"
+}
