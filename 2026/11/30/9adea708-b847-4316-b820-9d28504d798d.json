@@ -1,0 +1,22 @@
+{
+    "round_id": "9adea708-b847-4316-b820-9d28504d798d",
+    "draw_title": "HUGE CASH INSTANT WINS | £30,000 JACKPOT | £5,000 END PRIZE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/huge-cash-instant-wins-30000-jackpot-5000-end-prize/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "589b6cfd31aab7019329ecca088c962568e902b484e331a940085d4215e51af7",
+    "drand_seed_hash": "839d4895235bf2b1be9a54fe7b388f808d0d988af4850583066de9b9f33fe545b0eaf06e531a3d359ae7f18fbe0a7f75",
+    "client_seed": "1796072756991",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 177023,
+    "max_tickets": 778954,
+    "combined_hash": "3e0786f09c61bc6298f16b17f00c931a4fc4c3ce9349337bf1f0b8e65dbabad7",
+    "result": "333799",
+    "external_round_id": "34423133",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T21:05:56.000000Z",
+    "revealed_at": "2026-11-30T21:06:06.000000Z"
+}
