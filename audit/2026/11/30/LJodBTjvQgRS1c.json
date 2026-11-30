@@ -1,0 +1,20 @@
+{
+    "record_id": "LJodBTjvQgRS1c",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "SMOKELESS COAL BUNDLE | SUPPLIED BY PEARSONS OF DUNS",
+    "competition_url": "https://borderscompetitions.co.uk/comp/smokeless-coal-bundle-supplied-by-pearsons-of-duns/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3721195,
+    "text": "bc-audit-reveal 1\nseal 2bc8c86156ca784a625f8e1fad6b70861390755713aa8d1be38e7636bc57b0ad\nkey 7898f5d37d3ae792e32aa2e78f166e72bad2d4d58b01eb4e74f2c132aa8c7bda\nissued 15651\nlines 230 2c99f02614f415f7534af746767813e301352f66a50f6632f787ba925cf4863a\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-11-30T20:45:02Z\n",
+    "text_sha256": "d0deb14841544c708ddb7926f1fd39fb07b9818697a3a0aa979d18f841e5a6b0",
+    "seal_record": "6yKqy73UBnjAM2",
+    "key_matches_seal": true,
+    "received_at": "2026-11-30T20:45:06.000000Z",
+    "prev_hash": "9e947d885a2e2f1ac4c4a2c7c96f5c5a70d9664d2ef3cd7b78473aa7cb7fab26",
+    "record_hash": "09b4f738619c3b724772f2789da0a5ea3b41f2e815731ea8fea533ef04967581"
+}
