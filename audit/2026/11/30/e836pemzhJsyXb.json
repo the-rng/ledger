@@ -1,0 +1,20 @@
+{
+    "record_id": "e836pemzhJsyXb",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "FIREWOOD BUNDLE | SUPPLIED BY PEARSONS OF DUNS",
+    "competition_url": "https://borderscompetitions.co.uk/comp/firewood-bundle-supplied-by-pearsons-of-duns/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3721213,
+    "text": "bc-audit-reveal 1\nseal 67a6f3a0d0d6cc038e73431afa4bad9d24e938cc7efd4ae8c92b2479acc55a12\nkey f7061f618daa6bd108f9b3683faae5d18704d4ca732099b98483678e7835b86f\nissued 12864\nlines 242 5d1e10a7d85b1f69062c07d938dd19c1ab0e83f3e60ef6022426e6f62ce3643c\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-11-30T20:45:02Z\n",
+    "text_sha256": "34e1b1154ad3799350db166428ee65a54322b4debbe5dc401e0a6e2f9d523644",
+    "seal_record": "xejTrQPsD35vcW",
+    "key_matches_seal": true,
+    "received_at": "2026-11-30T20:45:06.000000Z",
+    "prev_hash": "a857fda796805722cb91bc4cbf5e19d53555981aedc0b4157d99ed2bed70fd8a",
+    "record_hash": "9e947d885a2e2f1ac4c4a2c7c96f5c5a70d9664d2ef3cd7b78473aa7cb7fab26"
+}
