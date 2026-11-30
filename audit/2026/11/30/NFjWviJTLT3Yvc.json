@@ -1,0 +1,18 @@
+{
+    "record_id": "NFjWviJTLT3Yvc",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "CHRISTMAS CASH | PRIZE EVERY TIME | £65,000+ IN PRIZES | £2,000 END PRIZE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/christmas-cash-prize-every-time/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3742342,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3742342\npool 55\ncapacity 20000\nprizes 20000 464a83fd192ace5ee5c0d7bf611a0697db4080558f4cb2e7bc7c972af414cb0b\nkey 0f61e144ed93e26052c821525bbedcada2b499281012f4e64918d8ebc18a9ae4\nsealed 2026-11-30T18:26:03Z\n",
+    "text_sha256": "ca4d9121cbf99113087a05661537d81d8380f466ebd167b852f2d01ff9a72394",
+    "received_at": "2026-11-30T18:26:49.000000Z",
+    "prev_hash": "493ba5ae03b2cb04d54d92660796752dfbbe98a5e2c5df3f584d45979514fcdb",
+    "record_hash": "190a08cba47fa02c0c093580410be243a66bce9ce5de929a5a778d29bed3f343"
+}
