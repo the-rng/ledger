@@ -1,0 +1,20 @@
+{
+    "record_id": "dL52H9qHS6iWZk",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "WIN THE SEPHORA FAVORITES ADVENT CALENDAR 2026 | £200 CASH ALT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-the-sephora-favorites-advent-calendar-2026-200-cash-alt/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3721169,
+    "text": "bc-audit-reveal 1\nseal 7f53cbf189d85bb153bcf8fb79b995e433f32d7b965089c9063b8bee1be2e30a\nkey 2d95c3cd6ecfe4f4d969eb43676b7b5d82cffb1762e632cce2e939678c9d6955\nissued 14100\nlines 327 c6f6c0ef9fae043b73c304b6ca3a98dc05008ce72db6fab114d5c72587d479bd\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-11-30T20:45:02Z\n",
+    "text_sha256": "66b41069dd440567e5f8bd62fe028a1f6eb1fdc68ebf04a78fa5a11c276c7dcb",
+    "seal_record": "SmGS5bTAYEeH1M",
+    "key_matches_seal": true,
+    "received_at": "2026-11-30T20:45:07.000000Z",
+    "prev_hash": "09b4f738619c3b724772f2789da0a5ea3b41f2e815731ea8fea533ef04967581",
+    "record_hash": "36c31cc2c9adced72425867e5b22b6edd2e6448f67b88d5880e655f13c3bfa56"
+}
