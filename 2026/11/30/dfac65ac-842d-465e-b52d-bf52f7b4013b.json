@@ -1,0 +1,22 @@
+{
+    "round_id": "dfac65ac-842d-465e-b52d-bf52f7b4013b",
+    "draw_title": "SMOKELESS COAL BUNDLE | SUPPLIED BY PEARSONS OF DUNS",
+    "competition_url": "https://borderscompetitions.co.uk/comp/smokeless-coal-bundle-supplied-by-pearsons-of-duns/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "e748f9c0394ac4625eb02564b7d9e4fb8f045e1456607f90d8d7ffeabae43778",
+    "drand_seed_hash": "8c6fa56ff58a958e2c58e7c9973b28a768985ec2b1bba9ea518e6ffbe83d845b8f8790d7df29e544308c8dda276c46e8",
+    "client_seed": "1796072334759",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 15651,
+    "max_tickets": 40000,
+    "combined_hash": "a45db3dfc355462e4acac5d0b08ce5552de337cb8fd06738d7e5f9b61855cc3e",
+    "result": "34085",
+    "external_round_id": "34422992",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:58:54.000000Z",
+    "revealed_at": "2026-11-30T20:59:02.000000Z"
+}
