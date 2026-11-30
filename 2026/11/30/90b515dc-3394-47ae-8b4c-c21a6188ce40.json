@@ -1,0 +1,22 @@
+{
+    "round_id": "90b515dc-3394-47ae-8b4c-c21a6188ce40",
+    "draw_title": "WIN THE SEPHORA FAVORITES ADVENT CALENDAR 2026 | £200 CASH ALT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-the-sephora-favorites-advent-calendar-2026-200-cash-alt/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "b0531f3a9de5cffe9824416cfbd09253910ea7ef521d072682337bca5bef3c73",
+    "drand_seed_hash": "a628998c1fb35422e268c75f02ae4d94592c8fb5ad176c827dc1479cf526506221a4c6e8e20012fab443a9abb67aab67",
+    "client_seed": "1796072260254",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 14100,
+    "max_tickets": 14100,
+    "combined_hash": "7cdc8059199c58a1ccc7d46f58d5f5cb77577cb3e1dfade914f9b2df2a55a6a0",
+    "result": "9577",
+    "external_round_id": "34422968",
+    "processing_status": "completed",
+    "created_at": "2026-11-30T20:57:40.000000Z",
+    "revealed_at": "2026-11-30T20:57:50.000000Z"
+}
