@@ -1,0 +1,20 @@
+{
+    "record_id": "cUFQ7yFYShNzyG",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "THE 1P MEGA CASH WHEEL | 2,500 PRIZES | £30,000 TOTAL JACKPOT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/the-1p-mega-cash-wheel/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3721803,
+    "text": "bc-audit-reveal 1\nseal e27eb3b50054fbc68cce3df87b8e6348b27a6ec2e631eb9499bc22f848cb8baa\nkey cf3de864e3d2cbf7ed296db9029e9dcfd12202d7925ca36ea68216fd86648eb4\nissued 3378672\nlines 6686 7770e3e4a489f208a9c7de508c231212773743966deeb344bd989b9b6c0de581\nwins 1392 468545fc29ff8245d1df68483e9361c71a873f3d2351a4693ae382e692786915\nchain 2877 55dc28b828a712ec284b1b5d9d8ba24ed0d2ca644f7b901a6423c958219fb429\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-11-30T20:00:49Z\n",
+    "text_sha256": "e802bbbdebc61bb2dff282115ea1380d7d24f83fc2a0977f02216e65bcf5a494",
+    "seal_record": "iJDTx8dTPha1Jj",
+    "key_matches_seal": true,
+    "received_at": "2026-11-30T20:00:50.000000Z",
+    "prev_hash": "190a08cba47fa02c0c093580410be243a66bce9ce5de929a5a778d29bed3f343",
+    "record_hash": "08193db05331967c4d83714d693228b0f73f0fa7012ffa2ffccc180c3d1c78fc"
+}
