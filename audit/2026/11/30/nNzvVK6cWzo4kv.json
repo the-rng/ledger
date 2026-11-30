@@ -1,0 +1,18 @@
+{
+    "record_id": "nNzvVK6cWzo4kv",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "THE 1P MEGA FRUIT CHOP | 2,500 PRIZES | £40,000+ TOTAL JACKPOT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/the-1p-mega-fruit-chop/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3743210,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3743210\npool 58\ncapacity 6700000\nprizes 2500 f5dc50ba6ebc2eb59f2b673587222085aa9fb25a65caf75de0a8a52cef0cad47\nkey 2739e00dee9aee5e20ac07cfeda1bfaa4d4daf0dd1bf1e6ced13e64c7eecc993\nsealed 2026-11-30T23:51:32Z\n",
+    "text_sha256": "739068b874a16527ce675d1b30fab8d23f8248b5474493affe2e539a6f157e3b",
+    "received_at": "2026-11-30T23:51:50.000000Z",
+    "prev_hash": "36c31cc2c9adced72425867e5b22b6edd2e6448f67b88d5880e655f13c3bfa56",
+    "record_hash": "bfb024af048e6738654bf22043175eacd144d9c48c4e0a97675d2f6b79174cc2"
+}
