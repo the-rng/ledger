@@ -1,0 +1,18 @@
+{
+    "record_id": "pGanMwSw87EfSY",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "4x STILL GAME HEAVEN SENT LIVE TICKETS | £500 CASH ALT | DAY 5",
+    "competition_url": "https://borderscompetitions.co.uk/comp/4x-still-game-heaven-sent-live-tickets/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3743731,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3743731\npool 61\ncapacity 79760\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey be5a40a6ed1d013a964d952a41cc1c438c9209ae4eb924187eda09c74af7c6cc\nsealed 2026-12-01T12:40:49Z\n",
+    "text_sha256": "bb149ac996a250a5ad41ab577f3ad5766c745e87303b833ed59ff4f103fcb3d1",
+    "received_at": "2026-12-01T12:41:04.000000Z",
+    "prev_hash": "46c2d4118ebe809fcd9db43091cef283ccf7669fb8ee5fa7596037e78102e919",
+    "record_hash": "6efdea8f130355db93747df6020f11fcc3c8bea4ad03c23ef251537d28dbe27b"
+}
