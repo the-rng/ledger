@@ -1,0 +1,18 @@
+{
+    "record_id": "8yCCs48ir8KXZw",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "BRADLEYS MAGICAL HUGE CASH INSTANT WINS | LOWEST WIN = £750 | £30,000 JACKPOT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/bradleys-magical-wins/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3743332,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3743332\npool 59\ncapacity 778954\nprizes 20 4c5dfb94a4242edd52a786abd530aff43e3e6474fda875289100ed9c75bf6850\nkey f3f9de66fcd9a7eb906eec5085a560d93dd7a6509322138a59c95dabc20eae3b\nsealed 2026-12-01T00:08:04Z\n",
+    "text_sha256": "e9f2aa0b3e62cecaf8df92aff0aadd950d4b8c4631f1fc6fcafda96a537db2b5",
+    "received_at": "2026-12-01T00:08:06.000000Z",
+    "prev_hash": "bfb024af048e6738654bf22043175eacd144d9c48c4e0a97675d2f6b79174cc2",
+    "record_hash": "46c2d4118ebe809fcd9db43091cef283ccf7669fb8ee5fa7596037e78102e919"
+}
