@@ -1,0 +1,18 @@
+{
+    "record_id": "vVkuvEhZV4kyYp",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "FREE FUEL FOR A YEAR | £200 A MONTH | £2,000 CASH ALT | DAY 6",
+    "competition_url": "https://borderscompetitions.co.uk/comp/fuel-paid-for-a-year/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3746674,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3746674\npool 63\ncapacity 180000\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey f32c3ade2c4e8cb4827bcfeebaee3f96015866ab34b85b7ff1bcb002a1202d35\nsealed 2026-12-02T18:14:08Z\n",
+    "text_sha256": "7c7812817f3e2f15ffae0a54a7572c95aaff022fa8d678e53f8b737265175166",
+    "received_at": "2026-12-02T18:14:50.000000Z",
+    "prev_hash": "a4edf9bb95f49ea4285360fa8f601df0e3286b725c6e70f5dfb34f7d9df88b70",
+    "record_hash": "17fc826964325bb1892d8dde2f02dd304d5307cb63183d9834289a615a1995e0"
+}
