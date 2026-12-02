@@ -1,0 +1,22 @@
+{
+    "round_id": "862e6de4-8d9e-45a1-ae6c-e400cc9b9c14",
+    "draw_title": "WIN £10,000 CASH FOR 1P",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-10000-cash-for-1p/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "0d77133945856293d6b85eedba1279eec0736d500474c29d64ce3bca2344bf58",
+    "drand_seed_hash": "a1259c4b0672548abc9decf12c47470df12f1aeec446dd36af383e78d94fd3a97453942d01a2346ab24374af1b8f8f85",
+    "client_seed": "1796245025662",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 1909813,
+    "max_tickets": 2500000,
+    "combined_hash": "86bc133a2b04039ccb72bbd7b46337bb3f2e63c5bd0d1cc99056cce87e1b9da3",
+    "result": "1871975",
+    "external_round_id": "34480556",
+    "processing_status": "completed",
+    "created_at": "2026-12-02T20:57:05.000000Z",
+    "revealed_at": "2026-12-02T20:57:14.000000Z"
+}
