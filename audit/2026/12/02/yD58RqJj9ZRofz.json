@@ -1,0 +1,20 @@
+{
+    "record_id": "yD58RqJj9ZRofz",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "£10,000 GIFT CARD MEGA WINS",
+    "competition_url": "https://borderscompetitions.co.uk/comp/10000-gift-card-mega-wins/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3725366,
+    "text": "bc-audit-reveal 1\nseal 711bbc9a13e69993cdc823c6be53e3cc4248d5e0bb3ed4a13932c4bfd1ceb6bd\nkey b78506b1a3432b3ef7662d737ce3af89ae8db5fa8f161e87be26029b4964bae0\nissued 327675\nlines 2365 e05ef47e2959cff9b15362422d07a2dbd4790ff03c11eb92a505dea50756b4b5\nwins 17 d614a8811cd4689ef01ce60f2897f041251a01878c4361651a97069df86f04a1\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-02T20:00:22Z\n",
+    "text_sha256": "09293a69c7d904826ebc871b9ac890aab0eda8bda786ed1979a424b66b3703b7",
+    "seal_record": "L3wzDetMfBrFrj",
+    "key_matches_seal": true,
+    "received_at": "2026-12-02T20:00:49.000000Z",
+    "prev_hash": "17fc826964325bb1892d8dde2f02dd304d5307cb63183d9834289a615a1995e0",
+    "record_hash": "e3f5f23ec8964021a4df07bb17862895a7f3bbda0aa0add808d34711025deb97"
+}
