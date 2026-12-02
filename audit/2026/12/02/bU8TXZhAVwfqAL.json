@@ -1,0 +1,18 @@
+{
+    "record_id": "bU8TXZhAVwfqAL",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "MEOW MEOW TEST",
+    "competition_url": "https://staging.borderscompetitions.co.uk/comp/meow-meow-test/",
+    "operator": {
+        "name": "The-RNG",
+        "website": "https://the-rng.com",
+        "company_number": "SC1111111"
+    },
+    "site": "staging.borderscompetitions.co.uk",
+    "product_id": 699646,
+    "text": "bc-audit-seal 1\nsite staging.borderscompetitions.co.uk\nproduct 699646\npool 13\ncapacity 100\nprizes 3 d471c0465d1ba7044b2a2761e16c58082edac6f90915b3f6776cf1095a5d54b9\nkey 3c9ca8e9a885983bd163d8fd5a721d2d67814291759c2ae48c4c3cbf4cc29a13\nsealed 2026-12-02T20:04:18Z\n",
+    "text_sha256": "6371e2b65e93d25ab6f94ebf793ef7cb8f972d519f017b3cde0bc2f382baf8fa",
+    "received_at": "2026-12-02T20:04:59.000000Z",
+    "prev_hash": "e3f5f23ec8964021a4df07bb17862895a7f3bbda0aa0add808d34711025deb97",
+    "record_hash": "9a82b93f73f4fb5b99ccafd5512a3f9895a4fda4f0d6dd9b0198e6cda1d271b8"
+}
