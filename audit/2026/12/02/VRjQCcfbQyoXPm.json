@@ -1,0 +1,20 @@
+{
+    "record_id": "VRjQCcfbQyoXPm",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "WIN £10,000 CASH FOR 1P",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-10000-cash-for-1p/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3725362,
+    "text": "bc-audit-reveal 1\nseal 25c1e4b23f7d07a5cf9b32362bba8e989d625eeaded087148623560f34a9424a\nkey 88ad8668c5ab17388fcfd1ef69ff84086e6c45ec35f57b7b44809f5118a67d71\nissued 1909813\nlines 4447 90d7266089dd85f2e09fc3cc909d0d4c3a5f9f549ec3c3d8769ba808a95394ea\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-02T20:47:49Z\n",
+    "text_sha256": "89b9a2cae4fe6024bec446ff861c39000970c9708d50204bf62b999239b2d5f0",
+    "seal_record": "8ERBQiA47EZbCv",
+    "key_matches_seal": true,
+    "received_at": "2026-12-02T20:48:02.000000Z",
+    "prev_hash": "9a82b93f73f4fb5b99ccafd5512a3f9895a4fda4f0d6dd9b0198e6cda1d271b8",
+    "record_hash": "40ce600c654ecf2d0389c3799e4817f123d3a6817f37fca6b741ef1b9c0141b8"
+}
