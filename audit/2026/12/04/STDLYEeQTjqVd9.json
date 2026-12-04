@@ -1,0 +1,20 @@
+{
+    "record_id": "STDLYEeQTjqVd9",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "PEER2PEER CHARITY RAFFLE | £8,800+ IN PRIZES | 5X END PRIZES!",
+    "competition_url": "https://borderscompetitions.co.uk/comp/peer2peer-charity-raffle/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3685271,
+    "text": "bc-audit-reveal 1\nseal 4eb3c7a5361439375da5305cdeab8d97c8d8a765ae2c1b12ee2872c1fa808061\nkey bbe934d89005559debf40343adf9602c439b1f8d9649eb9f36f2ea930f620637\nissued 5156\nlines 1116 e1b6072ab866feb6c26f757d8e96d19b0ae843009114dbaca99c55d91f74d3e0\nwins 101 f9aaada15e2ef5385cfc32c5c1c9dd5519983e2aa4a8efe99ef737098336ee45\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-04T20:45:01Z\n",
+    "text_sha256": "b9b2b5eb839a75892d00e18734b58e6f6829b995189c7c5468ee8b1c0399bc0a",
+    "seal_record": "Un7VrY7Ys52AWJ",
+    "key_matches_seal": true,
+    "received_at": "2026-12-04T20:45:04.000000Z",
+    "prev_hash": "511ce8f4028f64659280dc5e004df259f36bc613f9bb03a3883c3c9834320a00",
+    "record_hash": "ff525ad8036985c17f41954ad4b33795586462e0215615a4d8e85efee63a87f9"
+}
