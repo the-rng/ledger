@@ -1,0 +1,18 @@
+{
+    "record_id": "sLCdg9HDSmHcfE",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "£3,000 NINJA SPENDING SPREE | PICK YOUR OWN BUNDLE | £3,000 CASH ALT | DAY 7",
+    "competition_url": "https://borderscompetitions.co.uk/comp/3000-ninja-spending-spree-pick-your-own-bundle-3000-cash-alt-day-7/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3752502,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3752502\npool 64\ncapacity 300000\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey 336aae5d2d1e4f0cff003cb254c51ae91fee5e20c7f20d794008e63faa5daa73\nsealed 2026-12-04T17:32:12Z\n",
+    "text_sha256": "427b1b0aea24deeb4e5d501e703beafff38495fc465b29a9a8d944fb49c8b74d",
+    "received_at": "2026-12-04T17:32:49.000000Z",
+    "prev_hash": "40ce600c654ecf2d0389c3799e4817f123d3a6817f37fca6b741ef1b9c0141b8",
+    "record_hash": "1232f33ad5748820dc103a274341943d8eb8618b2a2109cc906516b9bcac8f78"
+}
