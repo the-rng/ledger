@@ -1,0 +1,22 @@
+{
+    "round_id": "8d8f110d-2efb-4eec-9d4a-b4300a89c58c",
+    "draw_title": "WIN £20,000 TAX FREE CASH FOR 20P | 12 DAYS OF BORDERS - DAY 1",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-20000-tax-free-cash-for-20p-12-days-of-borders-day-1/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "bc9d65a8f2e468ae762e449f527e3f1da931f6101ea963431377cd1931bbada5",
+    "drand_seed_hash": "b76e4eaffc04dce52020f8b148168f53fc53baf887ba9f01be89fb3dcbfce2b0aed2c0a79bb5f353594d9262a4ba1345",
+    "client_seed": "1796418753835",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 152439,
+    "max_tickets": 225000,
+    "combined_hash": "7b3aa5530cbf07db47973ae6c3119d32df9046ec2ab1caa932b8fdf5ed61caa9",
+    "result": "12340",
+    "external_round_id": "34538465",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:12:33.000000Z",
+    "revealed_at": "2026-12-04T21:12:41.000000Z"
+}
