@@ -1,0 +1,22 @@
+{
+    "round_id": "1e496cbb-75d6-4960-9a9d-3f3d571bd3b3",
+    "draw_title": "PROJECT 1 MILLION | £1,000 TICKET BUNDLE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/project-1-million-1000-ticket-bundle/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "d739072018e2bc4f99ff820742c25d28fba799817cacaf2808b926f594049da3",
+    "drand_seed_hash": "8fb772199a388261176219d63c6e2047d510b5718b69c8c60c0a0358651f6b3b71d7b0d805ffd489d320adc64dc75ecb",
+    "client_seed": "1796418200548",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 40000,
+    "max_tickets": 40000,
+    "combined_hash": "68ee296b9b050fc54ba651f17c9768917626db5e916a4edb7ecf227c8a96b27a",
+    "result": "30121",
+    "external_round_id": "34538281",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:03:20.000000Z",
+    "revealed_at": "2026-12-04T21:03:29.000000Z"
+}
