@@ -1,0 +1,22 @@
+{
+    "round_id": "f76343f5-0361-4044-bfc2-641d8c96e873",
+    "draw_title": "PEER2PEER CHARITY RAFFLE | £8,800+ IN PRIZES | 5X END PRIZES!",
+    "competition_url": "https://borderscompetitions.co.uk/comp/peer2peer-charity-raffle/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "4a279e250ad5674fa51cd723249d5b0f85a395e4c821d13ecb43cb6db4006bb1",
+    "drand_seed_hash": "931942c8badf034bb887a4ec2e613832e144346f2db04919b3d5d19ed94119dd9608fc5d682e285bdef4d06985d2ff57",
+    "client_seed": "1796418334191",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 5156,
+    "max_tickets": 7000,
+    "combined_hash": "468cfd6e52e65192ad9633c85f951620d269abfec6ca96558ce301850c2cf062",
+    "result": "5279",
+    "external_round_id": "34538326",
+    "processing_status": "completed",
+    "created_at": "2026-12-04T21:05:34.000000Z",
+    "revealed_at": "2026-12-04T21:05:44.000000Z"
+}
