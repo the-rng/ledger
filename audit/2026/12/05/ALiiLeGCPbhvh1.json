@@ -1,0 +1,20 @@
+{
+    "record_id": "ALiiLeGCPbhvh1",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "WIN A F1 PORTUGUESE GRAND PRIX 2027 PACKAGE FOR TWO | £2,250 CASH ALT | 12 DAYS OF BORDERS &#8211; DAY 2",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-a-formula-1-portuguese-grand-prix-2027-package/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3732440,
+    "text": "bc-audit-reveal 1\nseal dc791ceb113554cd161b40fba8b7f9fbc97dc3717d35b7123bc46e596e52a5f0\nkey 68623d13bc3af69ec1e384fc89f31f239be59ff297b90dd27d1eee3bc8c68b85\nissued 67248\nlines 712 c65a2677dd7dc4e7c104b6cf7bdfd1901426442f8467f7f571118018f417c4f6\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-05T21:00:02Z\n",
+    "text_sha256": "3ef70834735fce6c87ca2dde8ef9cd877fccbe043986d9d34fdc27e1adea9908",
+    "seal_record": "mYBbmTs5r8QJrq",
+    "key_matches_seal": true,
+    "received_at": "2026-12-05T21:00:04.000000Z",
+    "prev_hash": "033fe09e82e3255de56733ede6d8fefc4e609b8fe88fe03f8ea84eccb56c15d3",
+    "record_hash": "b9bc21de501d15beff444fc9affcc457c7115d903733f8541af0c2a098eb2267"
+}
