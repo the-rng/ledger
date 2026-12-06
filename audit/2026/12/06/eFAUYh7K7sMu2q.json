@@ -1,0 +1,18 @@
+{
+    "record_id": "eFAUYh7K7sMu2q",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "THE GOLDEN GROTTO | £50,000 OF INSTANT WIN PRIZES | TECH, TVs, BEAUTY &#038; MORE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/the-golden-grotto/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3757281,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3757281\npool 67\ncapacity 2500000\nprizes 557 b2eaa52350740c30e022a97ea052f9afefc7fce703ed419a7ec2f17751955a9f\nkey 5d862f2a72824afb64fcbb7ea3c76a1afb3fc78ca367e363354939c71627e950\nsealed 2026-12-06T20:12:04Z\n",
+    "text_sha256": "8b1e79df294a41b543542fc5f0da18f795fa2cde420a6d598d2915bf47a149f4",
+    "received_at": "2026-12-06T20:12:49.000000Z",
+    "prev_hash": "b9bc21de501d15beff444fc9affcc457c7115d903733f8541af0c2a098eb2267",
+    "record_hash": "bc2d393105c3fb5a8c187d0a108f41719b1bd32dc2c31dbb1f6bb5ad23be1f55"
+}
