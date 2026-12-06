@@ -1,0 +1,20 @@
+{
+    "record_id": "vU4cQAU38gDZrq",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "TWO NIGHT STAY AT MATFEN HALL FOR TWO PEOPLE | +£500 CASH! | LUXURY SUITE ROOM &#8211; DAY 3",
+    "competition_url": "https://borderscompetitions.co.uk/comp/two-night-stay-at-matfen-hall-for-two-people-500-cash-luxury-suite-room-day-3/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3742313,
+    "text": "bc-audit-reveal 1\nseal 554f86bd62128ca42de1619427151b5867717f14ab181c5a9af796d3b9200e62\nkey fe7453b6fe854b88a633a510fed953bffba638e1b62a51ecfdfaed71ee8a783f\nissued 86787\nlines 1376 1a5b6b8fbd518399ec3e2bd15e57656351d40bf76e3a01556db701cd15e86bbb\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-06T20:45:48Z\n",
+    "text_sha256": "bf0b37affdec607c0528d100e600ce10092ef28df7f453b071e8baf33b4fc65b",
+    "seal_record": "wJEj86kqZKo6hz",
+    "key_matches_seal": true,
+    "received_at": "2026-12-06T20:45:49.000000Z",
+    "prev_hash": "bc2d393105c3fb5a8c187d0a108f41719b1bd32dc2c31dbb1f6bb5ad23be1f55",
+    "record_hash": "a82975d6bd412d85e4ed71572a88e8a6bfa74e47c95c3fee5965912d6f1fc28e"
+}
