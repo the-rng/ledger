@@ -1,0 +1,18 @@
+{
+    "record_id": "BYkxJqDDzEozQn",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "£5,000 TUI HOLIDAY VOUCHER | FAMILY SUN HOLIDAY | £5,000 CASH ALT | DAY 10",
+    "competition_url": "https://borderscompetitions.co.uk/comp/5000-tui-holiday-voucher/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3763056,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3763056\npool 70\ncapacity 300000\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey 8551f5972426515e71bf333d4e753e40e42eda562a573daa3bb31fb9c6fe4259\nsealed 2026-12-07T16:02:28Z\n",
+    "text_sha256": "1a1ece5747cff69b280fe9fea5b8f648ba30ad52d675a3e96f6fd03f02207c9b",
+    "received_at": "2026-12-07T16:02:49.000000Z",
+    "prev_hash": "a82975d6bd412d85e4ed71572a88e8a6bfa74e47c95c3fee5965912d6f1fc28e",
+    "record_hash": "8361477f1c3984aeeef69586332931c145bd934a2170bea1a0f492a0b531ad14"
+}
