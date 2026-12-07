@@ -1,0 +1,22 @@
+{
+    "round_id": "9f5e50e7-419f-404c-8de6-f381d1b58a2a",
+    "draw_title": "2X £500 JOHN LEWIS VOUCHERS | £1,000 CASH ALT | DAY 4",
+    "competition_url": "https://borderscompetitions.co.uk/comp/2x-500-john-lewis-vouchers-1000-cash-alt-day-4/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "c31fabe8fb3b04a818bce1e497163204b77215e2c2b40dd43898177ab3cbb338",
+    "drand_seed_hash": "a22beef6f26462438606005519f6a3c171e1ca2e9f875ec35a69aa1cee5ef0bf09a489b662db72363501f613bd81f146",
+    "client_seed": "1796676841263",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 137532,
+    "max_tickets": 200000,
+    "combined_hash": "61ab53f91e9b7c11835d196d8583e40dc2a43e0e93e478f58800a99a25bd844c",
+    "result": "10146",
+    "external_round_id": "34624495",
+    "processing_status": "completed",
+    "created_at": "2026-12-07T20:54:01.000000Z",
+    "revealed_at": "2026-12-07T20:54:11.000000Z"
+}
