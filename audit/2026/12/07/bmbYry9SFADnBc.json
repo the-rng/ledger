@@ -1,0 +1,20 @@
+{
+    "record_id": "bmbYry9SFADnBc",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "2X £500 JOHN LEWIS VOUCHERS | £1,000 CASH ALT | DAY 4",
+    "competition_url": "https://borderscompetitions.co.uk/comp/2x-500-john-lewis-vouchers-1000-cash-alt-day-4/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3742444,
+    "text": "bc-audit-reveal 1\nseal 72458fe2e24e6781e07d47e70936b97f8d51bced0a2901787e8e990924516faa\nkey 8d224e4ea1cba8989d4250dbe404deebfed8959328764b0f94eca04a0518ecb7\nissued 137532\nlines 807 4ea10849ae74953373c3a5c6fa8d27ee05d10cf2bfbe62fb1f53ee88b3ae8a6b\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-07T20:45:48Z\n",
+    "text_sha256": "1ad1cdd3da518e17396daaef6637cfae09c2141c63a91304df4e97440e553dd2",
+    "seal_record": "xxATWr82dMyB9p",
+    "key_matches_seal": true,
+    "received_at": "2026-12-07T20:45:49.000000Z",
+    "prev_hash": "fd852bdf42c091aa3f87af5497a2b0267ea577a0d30fbd4ee7b67ea24194d52f",
+    "record_hash": "4ac5925490a42af8fb1dd588aa21831bdfcdc10fc7dc9193955a9ee10ffabe62"
+}
