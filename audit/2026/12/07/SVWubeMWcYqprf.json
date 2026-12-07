@@ -1,0 +1,18 @@
+{
+    "record_id": "SVWubeMWcYqprf",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "2026 SUR-RON LIGHT BEE X 72V ELECTRIC DIRT BIKE | £2,250 CASH ALT | DAY 11",
+    "competition_url": "https://borderscompetitions.co.uk/comp/2026-sur-ron-light-bee-x-72v-electric-dirt-bike-2250-cash-alt-day-11/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3764068,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3764068\npool 72\ncapacity 159750\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey 216d1f87aa265697f468f16d54241bd96fda4ce9a9270f45ee42af0345c75734\nsealed 2026-12-07T20:10:05Z\n",
+    "text_sha256": "6b058fb14218e869a95c2c55da2044bcc0dea7227a22e53d6c3655fb7528b55b",
+    "received_at": "2026-12-07T20:10:49.000000Z",
+    "prev_hash": "1499144c357ca1dac9789fd5e4e6a0c4b37285bafbdf617b21d6dbc324ed218a",
+    "record_hash": "fd852bdf42c091aa3f87af5497a2b0267ea577a0d30fbd4ee7b67ea24194d52f"
+}
