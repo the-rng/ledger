@@ -1,0 +1,20 @@
+{
+    "record_id": "HViQfyx2Lg7Brb",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "CHRISTMAS CASH | PRIZE EVERY TIME | £65,000+ IN PRIZES | £2,000 END PRIZE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/christmas-cash-prize-every-time/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3742342,
+    "text": "bc-audit-reveal 1\nseal ca4d9121cbf99113087a05661537d81d8380f466ebd167b852f2d01ff9a72394\nkey 21b778e1be69ef6dafd57513279c578dbcc20d5047da8c25906a6da6ed211132\nissued 8339\nlines 2518 e8105b6df1f78a6c5aff2dfc76efa6a0fcb0eebbf8d19a96e7f6d8fba4dcc72c\nwins 8339 2ffdf7cb4519a3b268b76e006b376812501da01a630d8b367ed9d99c76502ac5\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-07T20:00:02Z\n",
+    "text_sha256": "66dd7be27a2bbfae11c0134b3adf610ba078664923adf41844446ae93f631aa2",
+    "seal_record": "NFjWviJTLT3Yvc",
+    "key_matches_seal": true,
+    "received_at": "2026-12-07T20:00:04.000000Z",
+    "prev_hash": "27e0482a6332dc0ab90c9d9e3fd6cc7161c35c84807c8781e128cff3fb37e8c7",
+    "record_hash": "0a5f381acab30a8ab7e457084408b40838995c2f183960fbb3ddc4963525bee3"
+}
