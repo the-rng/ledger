@@ -1,0 +1,22 @@
+{
+    "round_id": "93df765b-9350-4eef-a93d-5fc03b12bd79",
+    "draw_title": "4x STILL GAME HEAVEN SENT LIVE TICKETS | £500 CASH ALT | DAY 5",
+    "competition_url": "https://borderscompetitions.co.uk/comp/4x-still-game-heaven-sent-live-tickets/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "44a0a25c031fd4e72c350ceaa14fc0bc5b52db7804c32de61821c4a0d391cb60",
+    "drand_seed_hash": "80e0baaeec2839ea52a06633dda2819aaa90fce45ce9e782b23f577bcdc42e3c358cb025a7e2808f58ae904b30804753",
+    "client_seed": "1796763008824",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 32889,
+    "max_tickets": 79760,
+    "combined_hash": "8264897c9c4f88a17492a7a62ae87adb02b035916d572abe4dc37e5b64d0f89e",
+    "result": "65747",
+    "external_round_id": "34653217",
+    "processing_status": "completed",
+    "created_at": "2026-12-08T20:50:08.000000Z",
+    "revealed_at": "2026-12-08T20:50:17.000000Z"
+}
