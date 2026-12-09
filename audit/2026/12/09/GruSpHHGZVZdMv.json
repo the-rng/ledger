@@ -1,0 +1,18 @@
+{
+    "record_id": "GruSpHHGZVZdMv",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "THE STANLEY CUP MEGA INSTANT WINS | £5,000+ IN PRIZES | 140 CUPS TO WIN!",
+    "competition_url": "https://borderscompetitions.co.uk/comp/the-stanley-cup-mega/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3766622,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3766622\npool 82\ncapacity 1500000\nprizes 140 d04b04c00a94057010c290a34773e7f1fc914cf054779d537f474d9d0518e139\nkey c74c2e80435134a279fb8ca535a6e0cf0986542f01f2c2e53d851a188ecbad53\nsealed 2026-12-09T18:04:30Z\n",
+    "text_sha256": "7338d42074ca57c72bd8e8a38a1bee165746506bac44b21b0f4f5d1ef8ef69ad",
+    "received_at": "2026-12-09T18:04:49.000000Z",
+    "prev_hash": "941584288a369d0a21748ba6fee438d4379eeacef53d16f7b6548b34f415ad3a",
+    "record_hash": "4fbf357bf69b95682635888fe9db041f1ffe10f22446c4197d2bbf3ea388f75a"
+}
