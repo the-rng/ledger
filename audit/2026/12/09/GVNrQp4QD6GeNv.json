@@ -1,0 +1,20 @@
+{
+    "record_id": "GVNrQp4QD6GeNv",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "FREE FUEL FOR A YEAR | £200 A MONTH | £2,000 CASH ALT | DAY 6",
+    "competition_url": "https://borderscompetitions.co.uk/comp/fuel-paid-for-a-year/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3746674,
+    "text": "bc-audit-reveal 1\nseal 7c7812817f3e2f15ffae0a54a7572c95aaff022fa8d678e53f8b737265175166\nkey 19ab5c12f8ff1e32d7b712b3d6dc7603a2de3a9f9a8ecb193f09722d8e17018c\nissued 82662\nlines 1405 06c19ce773ffaf967beb3ce258f64c69b93bba1e50fa155ece566b73c4d4d6d7\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-09T20:47:48Z\n",
+    "text_sha256": "c2c477ffa9b75e29ccd80487a0dfb1990c3b4ca50c0d43ed36613ec398d1aa4c",
+    "seal_record": "vVkuvEhZV4kyYp",
+    "key_matches_seal": true,
+    "received_at": "2026-12-09T20:47:49.000000Z",
+    "prev_hash": "4fbf357bf69b95682635888fe9db041f1ffe10f22446c4197d2bbf3ea388f75a",
+    "record_hash": "bbf360db1e6271eee173ab959d5981440354ca9de8f3c5d2b56410ce9f7c04e2"
+}
