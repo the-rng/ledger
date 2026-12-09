@@ -1,0 +1,22 @@
+{
+    "round_id": "7a3f9067-8257-4409-93e0-383b24c428fa",
+    "draw_title": "FREE FUEL FOR A YEAR | £200 A MONTH | £2,000 CASH ALT | DAY 6",
+    "competition_url": "https://borderscompetitions.co.uk/comp/fuel-paid-for-a-year/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "a2dbe2bf64749980e286fde2552357a5f0ccfcff7fcaf3d79ea3bf5c65c855b8",
+    "drand_seed_hash": "b017788ae7e75d2d5f0d8df2f39c0b698f33641f9b0c493a5795ebac9e315af8e053de889e0ce900ca5afbc80fcccf54",
+    "client_seed": "1796849931591",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 82662,
+    "max_tickets": 180000,
+    "combined_hash": "97e7a2177935107169dc64a9f49f3cad17753183376c839325158dc9daf8c743",
+    "result": "12088",
+    "external_round_id": "34682191",
+    "processing_status": "completed",
+    "created_at": "2026-12-09T20:58:51.000000Z",
+    "revealed_at": "2026-12-09T20:59:00.000000Z"
+}
