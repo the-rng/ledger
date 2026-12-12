@@ -1,0 +1,20 @@
+{
+    "record_id": "WmRrZNxwcuLyYH",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "WIN THE LEGO STAR WARS DEATH STAR FOR 1P | DAY 9",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-the-lego-star-wars-death-star-75419-for-1p/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3763059,
+    "text": "bc-audit-reveal 1\nseal fa83d5bb133b840516286e4294dd454f3f40aeb3d24c19d1ef8a7263acc9c91c\nkey a93fb02349c9910cf7c03c4ef035e095057e71d835f30990d51a3d2558bdec70\nissued 74892\nlines 324 f1b919f78a5908c9c9956803d9fd53c82a422ad1834835c475dbdc201f4e1073\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-12T21:00:02Z\n",
+    "text_sha256": "ef8e2271b4d79ba801b2ad742d794d07b76918936063edf841b8a4b4d4677368",
+    "seal_record": "uh9MJ9GQLBe45w",
+    "key_matches_seal": true,
+    "received_at": "2026-12-12T21:00:04.000000Z",
+    "prev_hash": "f582164e090aae1c0d7393dd9d64f7a9d58fce62e9b12c2e1e933b90d816a91c",
+    "record_hash": "492a4232226de84b18408f535643a35baefdcf4f16d3bd4a4ab0024f5c6a5e7e"
+}
