@@ -1,0 +1,20 @@
+{
+    "record_id": "yPrqycLLtp63vn",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "£5,000 TUI HOLIDAY VOUCHER | FAMILY SUN HOLIDAY | £5,000 CASH ALT | DAY 10",
+    "competition_url": "https://borderscompetitions.co.uk/comp/5000-tui-holiday-voucher/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3763056,
+    "text": "bc-audit-reveal 1\nseal 1a1ece5747cff69b280fe9fea5b8f648ba30ad52d675a3e96f6fd03f02207c9b\nkey 061f619a6e83903e20dcf95287cf74a56dd235fb5d99bfcada4e3486bad20741\nissued 144210\nlines 2086 3cec6c5c00fd855aecc508d3fea5333f6bb630fceee5d7a0796309d0209652d8\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-13T20:45:16Z\n",
+    "text_sha256": "a5f753d275376cc5fa7ea0a2145e888f255d670014415381697c1a7dec6476e5",
+    "seal_record": "BYkxJqDDzEozQn",
+    "key_matches_seal": true,
+    "received_at": "2026-12-13T20:45:49.000000Z",
+    "prev_hash": "492a4232226de84b18408f535643a35baefdcf4f16d3bd4a4ab0024f5c6a5e7e",
+    "record_hash": "4cae1f7eb030bc2da4c355542ac74c1b11e23537bf806eb8449fec46b4d27721"
+}
