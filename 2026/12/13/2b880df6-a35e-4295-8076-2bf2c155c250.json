@@ -1,0 +1,22 @@
+{
+    "round_id": "2b880df6-a35e-4295-8076-2bf2c155c250",
+    "draw_title": "£5,000 TUI HOLIDAY VOUCHER | FAMILY SUN HOLIDAY | £5,000 CASH ALT | DAY 10",
+    "competition_url": "https://borderscompetitions.co.uk/comp/5000-tui-holiday-voucher/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "9a066294627d5d5c859a22eabd9ba72ae7b27cc2d5de2ed3f296da7db31c2fdb",
+    "drand_seed_hash": "950ddb5d6c00ae3051f9281370ca970227b2d5704dbc8ee5f0d5949c5b777bfa439268e6f456e2591a47eaa9ab45c2df",
+    "client_seed": "1797195153828",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 144210,
+    "max_tickets": 300000,
+    "combined_hash": "e320a2ae053b3d1bb742dfd28160b7b1176c5da0bf090366d51c8ab929743193",
+    "result": "60836",
+    "external_round_id": "34797265",
+    "processing_status": "completed",
+    "created_at": "2026-12-13T20:52:33.000000Z",
+    "revealed_at": "2026-12-13T20:52:41.000000Z"
+}
