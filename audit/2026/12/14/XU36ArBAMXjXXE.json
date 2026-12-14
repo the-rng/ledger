@@ -1,0 +1,18 @@
+{
+    "record_id": "XU36ArBAMXjXXE",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "50 X £50 CASH INSTANT WINS FOR 1P | £2,500 IN PRIZES",
+    "competition_url": "https://borderscompetitions.co.uk/comp/50-x-50-cash-instant-wins-for-1p-2500-in-prizes/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3779821,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3779821\npool 85\ncapacity 500000\nprizes 50 5de55c1c91c8bf0dae3860b2b05742c5136db36205591eebd40916115ac65ea1\nkey 9fda3c2138a97f8f51b155d87c5b66392c7325b15e549fc9c79819d9b0f7ddbd\nsealed 2026-12-14T20:36:16Z\n",
+    "text_sha256": "be8dbc2af4b2bb8685da3385654d342beff423f4f329e464b94622d5c4835bec",
+    "received_at": "2026-12-14T20:36:49.000000Z",
+    "prev_hash": "b4fda64d89cb69f597c6ce8c96368132411fe6ec6751ac36b27ff44f39d0b488",
+    "record_hash": "15405a76284ccab172e7e59f4bc48a3f12967a1e89690e43f51ab4452417638f"
+}
