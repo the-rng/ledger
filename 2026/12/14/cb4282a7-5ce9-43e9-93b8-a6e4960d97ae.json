@@ -1,0 +1,22 @@
+{
+    "round_id": "cb4282a7-5ce9-43e9-93b8-a6e4960d97ae",
+    "draw_title": "2026 SUR-RON LIGHT BEE X 72V ELECTRIC DIRT BIKE | £2,250 CASH ALT | DAY 11",
+    "competition_url": "https://borderscompetitions.co.uk/comp/2026-sur-ron-light-bee-x-72v-electric-dirt-bike-2250-cash-alt-day-11/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "d8f308eb9fdd5136747cb73dc7e7504ca8610d5e843c744d87d2130db07cf3c0",
+    "drand_seed_hash": "868b1d5048af79d254e197a1d597aa70f5e96584bd678d931cc71131dd50a4addc744585cf17b2f04abfb832217215a3",
+    "client_seed": "1797281823158",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 90044,
+    "max_tickets": 159750,
+    "combined_hash": "4365e4bb26c0417771b011b3f0ca4beade4636fdc51e904b4d540c7c5f29f9b3",
+    "result": "120524",
+    "external_round_id": "34826155",
+    "processing_status": "completed",
+    "created_at": "2026-12-14T20:57:03.000000Z",
+    "revealed_at": "2026-12-14T20:57:11.000000Z"
+}
