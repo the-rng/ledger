@@ -1,0 +1,20 @@
+{
+    "record_id": "zW4tFfHEyejzbx",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "BRADLEYS MAGICAL HUGE CASH INSTANT WINS | LOWEST WIN = £750 | £30,000 JACKPOT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/bradleys-magical-wins/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3743332,
+    "text": "bc-audit-reveal 1\nseal e9f2aa0b3e62cecaf8df92aff0aadd950d4b8c4631f1fc6fcafda96a537db2b5\nkey 0c8ddfb88812a0ed20257629373b14aedd5c6db5765b2651cd72e38434dd0542\nissued 196297\nlines 5301 1f36a85be7e0d1f319d05c0f1e72764774f671af00a2139ebfabc9509b237df2\nwins 6 696544f91281fe1fd0d5af4e194f51cb9cb329d4457da8980622b64b2cb8146a\nchain 2 3ee034f5c6e74bf2f61cff698a20e71f7c055db4f55e6e0a2df1c32a24af7358\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-14T20:03:01Z\n",
+    "text_sha256": "5ed324e196a2821a43c7c70b5e7f90ab7d18d787ff73c285c03c8dcedbb8d21c",
+    "seal_record": "8yCCs48ir8KXZw",
+    "key_matches_seal": true,
+    "received_at": "2026-12-14T20:03:02.000000Z",
+    "prev_hash": "4cae1f7eb030bc2da4c355542ac74c1b11e23537bf806eb8449fec46b4d27721",
+    "record_hash": "b4fda64d89cb69f597c6ce8c96368132411fe6ec6751ac36b27ff44f39d0b488"
+}
