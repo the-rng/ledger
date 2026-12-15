@@ -1,0 +1,18 @@
+{
+    "record_id": "A19ZUXgyGWrDiA",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "NEW YEAR, NEW BANK BALANCE | HUGE CASH INSTANT WINS | LOWEST WIN = £750 CASH | £30,000 JACKPOT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/new-year-new-bank-balance/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3780990,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3780990\npool 86\ncapacity 778954\nprizes 20 c151408733c876ab5f822c1bfcbb05bf68aff8be0d1e8172ec8bd667ac4e86c2\nkey 2ea745b81b3ceff85b010a216c67f9c63e234ee398b6afcf644cb2bdf9324df8\nsealed 2026-12-15T15:39:59Z\n",
+    "text_sha256": "c0ccfe7e2143291b6d8819839783914d55c03e290dca93a5f09906e71bf9838f",
+    "received_at": "2026-12-15T15:40:02.000000Z",
+    "prev_hash": "83b1d5c66fddbb162afbc76a96a4ba13494d9d3711e0d5847ee892fa63aad462",
+    "record_hash": "c480ae98fc28596053526fb46e28047f1d6e23638a6bc00552294c80a1ffaab9"
+}
