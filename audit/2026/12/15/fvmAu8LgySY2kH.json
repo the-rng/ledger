@@ -1,0 +1,20 @@
+{
+    "record_id": "fvmAu8LgySY2kH",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "PRIZE EVERY TIME | DAILY EDITION | TUESDAY",
+    "competition_url": "https://borderscompetitions.co.uk/comp/prize-every-time-daily-edition-tuesday-2/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3765412,
+    "text": "bc-audit-reveal 1\nseal 784321d57e537f6d026d1662af7e7c9183406f159126fa921a821fc54e3d3740\nkey eadc4e55ad37547faba0dfe2e742528b56b816ef78ab9f4295c4fa6fe8a77622\nissued 1785\nlines 555 2140c324c121a756f12d5ca1c4338695731d2a67c931c06b78602fe8a7df477a\nwins 1785 3d6d1769ca5df5dd4bed77c43fdf5190b5385b95f8b30ab404f0d12601b02103\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-15T20:00:01Z\n",
+    "text_sha256": "518deb2538840fcff661bd84fb64681ca5b3069acf997205d6849896c642d3e0",
+    "seal_record": "bJQ3YK5LJmZLBs",
+    "key_matches_seal": true,
+    "received_at": "2026-12-15T20:00:02.000000Z",
+    "prev_hash": "c480ae98fc28596053526fb46e28047f1d6e23638a6bc00552294c80a1ffaab9",
+    "record_hash": "5473bc69ff4af19e87e613f87bf561199e827180f312d4cfc77b78cf756d7f67"
+}
