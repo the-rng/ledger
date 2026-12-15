@@ -1,0 +1,22 @@
+{
+    "round_id": "650b0062-3002-4e95-9f00-744a4b07d34a",
+    "draw_title": "ROLEX GMT-MASTER II STEEL & GOLD | 2024 FULL SET | £10,000 CASH ALT | DAY 12",
+    "competition_url": "https://borderscompetitions.co.uk/comp/rolex-gmt-master-ii-steel-gold-2024-full-set-10000-cash-alt-day-12/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "drand_server_seed": "0d62e275c517619108da750f81fa01c1158546ad0e2c7018cadc516f917d38b7",
+    "drand_seed_hash": "934b23d145042c7fd6cb042fc167167d4002913bb65b00c48e36c802077b3b2a2c8210085bca6f7f28e7d4acebb78707",
+    "client_seed": "1797368068722",
+    "static_salt": "aee874815cd18f485a56d43f49fab9d1",
+    "tickets_sold": 150252,
+    "max_tickets": 350000,
+    "combined_hash": "2c608bd8a8abccce8d56e23e512465fe03e601195b28f8cd8f7bcc50083ccdc3",
+    "result": "12781",
+    "external_round_id": "34854904",
+    "processing_status": "completed",
+    "created_at": "2026-12-15T20:54:28.000000Z",
+    "revealed_at": "2026-12-15T20:54:38.000000Z"
+}
