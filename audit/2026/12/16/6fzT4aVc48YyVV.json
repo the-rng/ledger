@@ -1,0 +1,20 @@
+{
+    "record_id": "6fzT4aVc48YyVV",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "THE 1P MEGA DROP INSTANT WINS | 2,500 PRIZES | £40,000+ TOTAL JACKPOT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/the-1p-mega-drop/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3765372,
+    "text": "bc-audit-reveal 1\nseal 31f76ff43c696c6bcfaa1b14232c590dac3fd0ea030f88da4d92d564a4969cb1\nkey cfda61516076f13a0135991b9023ecd21aa303e7cc7b36cc5b947406a79c0d2c\nissued 2690077\nlines 5861 6f16441e58d8ac13ddcb0069d2c11d73bfd2801fde9c45fbc47e0c660d09b3d8\nwins 968 983acdee97b912c91aa269ffc99c75087c5c366ef37e71e2f25a86892bf451a0\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-16T20:00:04Z\n",
+    "text_sha256": "ed66104d74f405aadcd31005f149494519b788262770af44d58a9b639950e461",
+    "seal_record": "ThpwNXkibfEmTj",
+    "key_matches_seal": true,
+    "received_at": "2026-12-16T20:00:08.000000Z",
+    "prev_hash": "ebc8542dacb25127861e63d0b53168bab1cb1f9c893c59691ef57bcecb9c3146",
+    "record_hash": "88ded4f383f205b41bbf05fbb4e264fd23e13b8e4845bd84e3fa81ed205de5c6"
+}
