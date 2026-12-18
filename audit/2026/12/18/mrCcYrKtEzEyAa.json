@@ -1,0 +1,20 @@
+{
+    "record_id": "mrCcYrKtEzEyAa",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "WIN £20,000 TAX FREE CASH FOR 1P",
+    "competition_url": "https://borderscompetitions.co.uk/comp/win-20000-tax-free-cash-for-1p/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3773396,
+    "text": "bc-audit-reveal 1\nseal 612c49090327f2dc6b3e702997679f6219ae8562e281648a2600d2ebaf667271\nkey d6bcb10682832356f6744f442adc4ca872908b3fcc78c645d7e2bf8800ffd734\nissued 3794984\nlines 7649 205ca2f6527bd16cd41a65750fb466bdfa9ad9d7dd20e1b34b1f37927c908f51\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-18T20:47:49Z\n",
+    "text_sha256": "d693914abf65b46f1cd1933f7d38b572fa092843dfd69936f131053047adf34d",
+    "seal_record": "aVqZU6iw4LHBRz",
+    "key_matches_seal": true,
+    "received_at": "2026-12-18T20:48:02.000000Z",
+    "prev_hash": "4696286af5eeab2c3c0eb8ddc98994615ef734e6a7f5f6e7763582bbebe4b5be",
+    "record_hash": "1419c257f0221cb28d5ba1b821cd07ba73a037347167720c5b1c150a0ce3582d"
+}
