@@ -1,0 +1,20 @@
+{
+    "record_id": "fCG6dnQGWUvcei",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "PROJECT 1 MILLION | £1,000 TICKET BUNDLE #3",
+    "competition_url": "https://borderscompetitions.co.uk/comp/project-1-million-1000-ticket-bundle-3/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3773380,
+    "text": "bc-audit-reveal 1\nseal 869a63bd4b72d69e545fefdb087ad84c2f1fc3a75fce29eafcf50f3ed219f3ad\nkey ddd4a082e55b71ad1dc3ebb4b3bf84e83d5443be7c5612f954d80920d61c52bb\nissued 40000\nlines 606 f13ed7e16e3903e383a7b1a20cca6b149735e0cc7c982c5b2261e63b3cf53f05\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-18T20:45:01Z\n",
+    "text_sha256": "8dfa6d025ed8df15d23ae1f8ecc8a5e3b5e680b9d87d3820543d038375fc6814",
+    "seal_record": "p56W6Q1QyJK1Z2",
+    "key_matches_seal": true,
+    "received_at": "2026-12-18T20:45:02.000000Z",
+    "prev_hash": "039a7439db8246f4097a28f5ce63d4500ed538d896a98a1bbf4e0308031a61da",
+    "record_hash": "4696286af5eeab2c3c0eb8ddc98994615ef734e6a7f5f6e7763582bbebe4b5be"
+}
