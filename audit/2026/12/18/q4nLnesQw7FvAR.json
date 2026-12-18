@@ -1,0 +1,18 @@
+{
+    "record_id": "q4nLnesQw7FvAR",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "WIN THIS AUDI RS3 + INSURANCE FOR A YEAR | OR £35,000 CASH | ONLY 3P A TICKET",
+    "competition_url": "https://borderscompetitions.co.uk/comp/audi-rs3-for-3p/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3781207,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3781207\npool 87\ncapacity 4166667\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey d38b03161d1630042ab33d79672b18c4aa6cd6d44dd13d7a10869836648c3950\nsealed 2026-12-18T12:05:58Z\n",
+    "text_sha256": "771d1d66a430fb92a2c09507092743bfb1877a12d8ccbbef3c559415cdce4e84",
+    "received_at": "2026-12-18T12:06:02.000000Z",
+    "prev_hash": "a0323b73cf54c935ceca27bfc0793ba28f29c315a58c3b6f4355ac7fca6816f4",
+    "record_hash": "e6b63309e71518ff21a3fa7fe3f1c2b6bf1c700f4ad1621a060ac49c4d47f97a"
+}
