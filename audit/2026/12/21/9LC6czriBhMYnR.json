@@ -1,0 +1,18 @@
+{
+    "record_id": "9LC6czriBhMYnR",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "LUCKY 7s SCRATCHER | £7,777 STAR PRIZE | 125 CASH INSTANT WINS | £12,000 IN PRIZES",
+    "competition_url": "https://borderscompetitions.co.uk/comp/lucky-7s-scratcher/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3797610,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3797610\npool 88\ncapacity 230000\nprizes 125 d0cf09c152d54e88433a66c4d4092d4f62416216d0333269d3dbabf6c2afd5c5\nkey 30233fd9ab0be8eb23f31c691a962cde15d7b392a824f1ad973d615b594679d3\nsealed 2026-12-21T18:56:18Z\n",
+    "text_sha256": "480dea5355ee9a21ba46e4e0e1ebf7ae5e3d9597d756a146ed20c530b434789c",
+    "received_at": "2026-12-21T18:56:49.000000Z",
+    "prev_hash": "e0b091475451a5a22ba4819f190291d85a71e5e9e50b669f33491adb40486d2f",
+    "record_hash": "946654832c10e3c25b6b4907a43c9467ae1f66dcd3a2ad1ed9afdec5eef0f735"
+}
