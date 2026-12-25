@@ -1,0 +1,20 @@
+{
+    "record_id": "Q8NifffAT9YV7b",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "MEMBERS ONLY | MACBOOK PRO PROLED XDR DISPLAY + IPHONE 18 PRO | £3,000 CASH ALT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/members-only-win-an-apple-bundle-macbook-pro-iphone-18-pro-3000-cash-alt/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3743881,
+    "text": "bc-audit-reveal 1\nseal 8d8ab15e99e147f81fda00c1201785a2cb3b81d3d7f6871a25c826dd1bf3c2a8\nkey 74f61374adf4c5b6f37b6fea119c3f4dd0968f004f4e6dd1c524ea518d48ca7d\nissued 48711\nlines 383 bd44e751b74ea7aafa724b1241722ff4a307b5190527c2b8e90fc25805982631\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-25T16:45:01Z\n",
+    "text_sha256": "ebebf77e26d6f3d669165dda40e0481554a8fddd09701a0ab501e786ccec498f",
+    "seal_record": "8fMp1n2Ah5eCa5",
+    "key_matches_seal": true,
+    "received_at": "2026-12-25T16:45:02.000000Z",
+    "prev_hash": "75e1407cd7af242cc4d3100c1eeeddbef066e658967275768f3274c809da4240",
+    "record_hash": "77b7b5628ad9d1af6322a71d6e5d9699e09d0affca56967cd903ef39cc2cc4de"
+}
