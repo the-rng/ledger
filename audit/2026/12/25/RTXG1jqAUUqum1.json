@@ -1,0 +1,20 @@
+{
+    "record_id": "RTXG1jqAUUqum1",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "PROJECT: £1 MILLION IN PRIZES | 10,000 INSTANTS | £100,000 END PRIZE | STAR PRIZE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/project-1-million/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3724296,
+    "text": "bc-audit-reveal 1\nseal 474b024eb6b6a03c82e957b9e2b1ca73e8a99dc85cd7e3b49c6f51f36e107a78\nkey f028006120c86187bfe74505517373b621d688fac894af129af37beb4b604833\nissued 503735\nlines 27377 8d0a702eac152426a385df1b9c5c4225791cd579dd10c3960a4ef1356e899f20\nwins 810 31841a891f79fbc6eb79a0e9bf166c5641a881e2ce5ab8866c161c68689761f5\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nrevealed 2026-12-25T16:48:38Z\n",
+    "text_sha256": "52703a748de28ce0ea4f5b7c41f59518f5d2012432c704c416f537f1c9ade459",
+    "seal_record": "Mm2mfnhaLZiyrD",
+    "key_matches_seal": true,
+    "received_at": "2026-12-25T16:48:52.000000Z",
+    "prev_hash": "77b7b5628ad9d1af6322a71d6e5d9699e09d0affca56967cd903ef39cc2cc4de",
+    "record_hash": "ff42b18025fa45cab4e31fdaf051b779b4e6e0414a87d28885cc2b454465aef5"
+}
