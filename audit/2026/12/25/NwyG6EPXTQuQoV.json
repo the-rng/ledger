@@ -1,0 +1,18 @@
+{
+    "record_id": "NwyG6EPXTQuQoV",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "JACKS 1P MEGA CHRISTMAS WHEEL | 2,500 PRIZES | £40,000+ TOTAL JACKPOT",
+    "competition_url": "https://borderscompetitions.co.uk/comp/jacks-1p-mega-christmas-wheel/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3807258,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3807258\npool 90\ncapacity 6700000\nprizes 2500 afa3e040ead576124634552fbef438b0385da8d327836bfb09386f62c3902bca\nkey cabc3c07ae767749299cfae7a2151407bae40844bd59ec7ac63f86c7f5a011bf\nsealed 2026-12-25T13:25:34Z\n",
+    "text_sha256": "89b1ecfa970f3079ee2ce92886fe6c56120e0f98951ad41e2fe82bf8cc6c5528",
+    "received_at": "2026-12-25T13:25:50.000000Z",
+    "prev_hash": "a62eb63fa20b0d42e63e441468c3d3385662ac1a6b825ce4c92df5f051a965c7",
+    "record_hash": "75e1407cd7af242cc4d3100c1eeeddbef066e658967275768f3274c809da4240"
+}
