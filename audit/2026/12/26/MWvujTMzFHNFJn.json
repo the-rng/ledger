@@ -1,0 +1,18 @@
+{
+    "record_id": "MWvujTMzFHNFJn",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "PRIZE EVERY TIME | CASH EDITION | 20,000 PRIZES",
+    "competition_url": "https://borderscompetitions.co.uk/comp/prize-every-time-cash-edition-20000-prizes/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3810845,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3810845\npool 92\ncapacity 20000\nprizes 20000 464a83fd192ace5ee5c0d7bf611a0697db4080558f4cb2e7bc7c972af414cb0b\nkey 103eb4c93a527745c14630f6de2ac084cdea5dee233e2e06661130f27d451005\nsealed 2026-12-26T13:03:34Z\n",
+    "text_sha256": "41c5e324282924fe40c23b1912e06a86a5949e37738cccae23b889ad2b3dbb7b",
+    "received_at": "2026-12-26T13:03:49.000000Z",
+    "prev_hash": "ff42b18025fa45cab4e31fdaf051b779b4e6e0414a87d28885cc2b454465aef5",
+    "record_hash": "56cc8db70fe9f6febdce266df2477bb2b270bb0881f7323c72d0021c40834d1c"
+}
