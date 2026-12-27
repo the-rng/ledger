@@ -1,0 +1,18 @@
+{
+    "record_id": "GQXKufKT22adWm",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "£1,000 TICKET BUNDLE | AUDI RS3 OR £35,000 | BOOST YOUR CHANCES!",
+    "competition_url": "https://borderscompetitions.co.uk/comp/1000-ticket-bundle-audi-rs3-or-35000-boost-your-chances/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3814293,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3814293\npool 94\ncapacity 200000\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey 4e630a65fb7180f1c0df6534c7661b45d01bcb38b104d40b955b5752029ed0db\nsealed 2026-12-27T20:12:44Z\n",
+    "text_sha256": "043833f290b3ccb0fcd291524e10935579fb9a2255f1c875d06e68edc597bfd3",
+    "received_at": "2026-12-27T20:12:49.000000Z",
+    "prev_hash": "8933f525afbf5aeb65467fcc0fda66067e782b816bfcf586f379e7c0eea7fe99",
+    "record_hash": "b192099b35f84e4d13f32821ba529a875fecd12bd26a230234dbfcb8ba31c1ff"
+}
