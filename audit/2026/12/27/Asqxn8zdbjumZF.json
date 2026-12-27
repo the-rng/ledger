@@ -1,0 +1,18 @@
+{
+    "record_id": "Asqxn8zdbjumZF",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "£1,000 SHOPPING VOUCHER | JANUARY SALES",
+    "competition_url": "https://borderscompetitions.co.uk/comp/1000-shopping-voucher-january-sales/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3814296,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3814296\npool 95\ncapacity 200000\nprizes 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nkey d30bef1fafe122ab9f6f2b8e84cb1245f1067dc9340f8efd2a74ca1b393c8a66\nsealed 2026-12-27T20:06:30Z\n",
+    "text_sha256": "b6c280526100630ac10aa9c65c27056067a3fd171424aa6898c6af8701b62928",
+    "received_at": "2026-12-27T20:06:49.000000Z",
+    "prev_hash": "bf9c151db04907ae13208fd01c1979feaea0f2e7ebfd7ef9a0948ff549ea1ebd",
+    "record_hash": "8933f525afbf5aeb65467fcc0fda66067e782b816bfcf586f379e7c0eea7fe99"
+}
