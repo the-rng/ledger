@@ -1,0 +1,20 @@
+{
+    "record_id": "LaxNcjyUsisWPm",
+    "record_type": "instant-win-audit-reveal",
+    "draw_title": "NUCLEAR",
+    "competition_url": "https://staging.borderscompetitions.co.uk/comp/nuclear/",
+    "operator": {
+        "name": "The-RNG",
+        "website": "https://the-rng.com",
+        "company_number": "SC1111111"
+    },
+    "site": "staging.borderscompetitions.co.uk",
+    "product_id": 699576,
+    "text": "bc-audit-reveal 1\nseal 8c49c709cd9b0995b1bc1d335dceb11952f04d5366fe5106bdfe7fcfff350d24\nkey f1a4e1ae39c353245d792cd5e1236f5a432954052f38635c0c71832fd59af49f\nissued 74\nlines 7 d923983b917205e2665589bcddbcea60bd8d528586db61e418ece7a08c53a073\nwins 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\nchain 0 0000000000000000000000000000000000000000000000000000000000000000\nstaff 7 685020a323e259d65d57d083e107dfe6ccb6f9f255055db3d01ca95d5ded6b12\nrevealed 2026-12-27T19:39:14Z\n",
+    "text_sha256": "ceac03ecb1a8f458ae1cf4b85d9c2c8318b3f5db851c4d96b700891f00a96e1d",
+    "seal_record": "d96wNWkXCCLkwL",
+    "key_matches_seal": true,
+    "received_at": "2026-12-27T19:39:18.000000Z",
+    "prev_hash": "56cc8db70fe9f6febdce266df2477bb2b270bb0881f7323c72d0021c40834d1c",
+    "record_hash": "23f990c5ddd475914d53c1ec9d2729b0a092346f817e62d3bf4b57f5ef1ad44e"
+}
