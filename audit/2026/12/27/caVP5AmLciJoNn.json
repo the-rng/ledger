@@ -1,0 +1,18 @@
+{
+    "record_id": "caVP5AmLciJoNn",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "ONE HIT WONDER | 1 ORDER PER PLAYER | £45,000+ IN PRIZES | £500 END PRIZE",
+    "competition_url": "https://borderscompetitions.co.uk/comp/one-hit-wonder/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3814290,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3814290\npool 93\ncapacity 837500\nprizes 1000 0d6deedc54f4fa758bd553739ce21642b3bca6090b08408d80d03375ef9af70a\nkey 213a8a923c5f9a9b49d85f2e138dac78fbefe00287b099d024a7ae68e729ac6e\nsealed 2026-12-27T19:59:22Z\n",
+    "text_sha256": "2b0c37b81174f7ed89338ca703fbe328a6bed41fd11ad7a9f81c27b60a1ac95c",
+    "received_at": "2026-12-27T19:59:49.000000Z",
+    "prev_hash": "23f990c5ddd475914d53c1ec9d2729b0a092346f817e62d3bf4b57f5ef1ad44e",
+    "record_hash": "bf9c151db04907ae13208fd01c1979feaea0f2e7ebfd7ef9a0948ff549ea1ebd"
+}
