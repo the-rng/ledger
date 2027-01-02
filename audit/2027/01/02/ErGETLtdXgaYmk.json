@@ -1,0 +1,18 @@
+{
+    "record_id": "ErGETLtdXgaYmk",
+    "record_type": "instant-win-audit-seal",
+    "draw_title": "PRIZE EVERY TIME | DAILY EDITION | THURSDAY",
+    "competition_url": "https://borderscompetitions.co.uk/comp/prize-every-time-daily-edition-thursday-2/",
+    "operator": {
+        "name": "Borders Competitions",
+        "website": "https://borderscompetitions.co.uk/",
+        "company_number": "SC754813"
+    },
+    "site": "borderscompetitions.co.uk",
+    "product_id": 3821983,
+    "text": "bc-audit-seal 1\nsite borderscompetitions.co.uk\nproduct 3821983\npool 99\ncapacity 3000\nprizes 3000 8d72f2377d371d94b57e1c874dedbed25db7905adbdd9e73024554df51da8cbd\nkey ef32dd41e50270749aaf82ecdaae435c2077e57f900b10a7845b9c6b26115ad5\nsealed 2027-01-02T15:32:22Z\n",
+    "text_sha256": "6e68c2d62b7795392ac2c25ae07d41115ae39637baa40acd8d67746d34a00ff7",
+    "received_at": "2027-01-02T15:32:51.000000Z",
+    "prev_hash": "76faaa351b4b319321d412201ca24a83b8f72ea06b38bac2fc96826a67fcb354",
+    "record_hash": "2c6f0970e826c1989cae0d60a2db08538fe2e86e900878ecfbfcad5ee04dd4a3"
+}
